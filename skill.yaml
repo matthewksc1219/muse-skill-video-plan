@@ -1,0 +1,5 @@
+name: video_plan
+title: 短片策劃與場景拆分 Video Plan
+description: 按片長、故事弧同視覺風格將短片拆成逐場計時結構；適用於短片、旅遊影片同社交影片腳本策劃。
+category: Media
+include_in_prompt: true
